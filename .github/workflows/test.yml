@@ -1,0 +1,11 @@
+name: Build Docker Image
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Build image
+        run: docker build -t test-container .
